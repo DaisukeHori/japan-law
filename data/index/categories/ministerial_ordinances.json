@@ -1,7 +1,7 @@
 {
   "category": "ministerial_ordinances",
   "category_name": "省令",
-  "count": 92,
+  "count": 97,
   "laws": [
     {
       "id": "508M60001000001",
@@ -520,15 +520,45 @@
       "category": "ministerial_ordinances"
     },
     {
-      "id": "505RPMD08140003",
-      "lawNum": "令和五年八月十四日内閣総理大臣決定",
-      "title": "内閣感染症危機管理統括庁に感染症危機管理統括審議官を置く規則",
+      "id": "508M60008000001",
+      "lawNum": "令和八年防災庁令第一号",
+      "title": "防災庁組織規則",
+      "category": "ministerial_ordinances"
+    },
+    {
+      "id": "508M60008000003",
+      "lawNum": "令和八年防災庁令第三号",
+      "title": "防災庁の所管する法令に係る情報通信技術を活用した行政の推進等に関する法律施行規則",
+      "category": "ministerial_ordinances"
+    },
+    {
+      "id": "508M60008000002",
+      "lawNum": "令和八年防災庁令第二号",
+      "title": "防災庁聴聞手続規則",
+      "category": "ministerial_ordinances"
+    },
+    {
+      "id": "508M60008000005",
+      "lawNum": "令和八年防災庁令第五号",
+      "title": "防災庁の所管に属する不動産及び船舶に関する権利の登記嘱託職員を指定する防災庁令",
+      "category": "ministerial_ordinances"
+    },
+    {
+      "id": "508M60008000004",
+      "lawNum": "令和八年防災庁令第四号",
+      "title": "防災庁所管に属する物品の無償貸付及び譲与に関する防災庁令",
       "category": "ministerial_ordinances"
     },
     {
       "id": "505RPMD08140002",
       "lawNum": "令和五年八月十四日内閣総理大臣決定",
       "title": "内閣感染症危機管理統括庁組織規則",
+      "category": "ministerial_ordinances"
+    },
+    {
+      "id": "505RPMD08140003",
+      "lawNum": "令和五年八月十四日内閣総理大臣決定",
+      "title": "内閣感染症危機管理統括庁に感染症危機管理統括審議官を置く規則",
       "category": "ministerial_ordinances"
     },
     {
