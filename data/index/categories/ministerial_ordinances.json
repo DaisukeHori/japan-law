@@ -1,7 +1,7 @@
 {
   "category": "ministerial_ordinances",
   "category_name": "省令",
-  "count": 97,
+  "count": 98,
   "laws": [
     {
       "id": "508M60001000001",
@@ -550,15 +550,21 @@
       "category": "ministerial_ordinances"
     },
     {
-      "id": "505RPMD08140002",
-      "lawNum": "令和五年八月十四日内閣総理大臣決定",
-      "title": "内閣感染症危機管理統括庁組織規則",
+      "id": "508M60000400080",
+      "lawNum": "令和八年経済産業省令第八十号",
+      "title": "地域経済牽引事業の促進による地域の成長発展の基盤強化に関する法律第十二条の四に規定する承認地域経済牽引事業用地整備に関する省令",
       "category": "ministerial_ordinances"
     },
     {
       "id": "505RPMD08140003",
       "lawNum": "令和五年八月十四日内閣総理大臣決定",
       "title": "内閣感染症危機管理統括庁に感染症危機管理統括審議官を置く規則",
+      "category": "ministerial_ordinances"
+    },
+    {
+      "id": "505RPMD08140002",
+      "lawNum": "令和五年八月十四日内閣総理大臣決定",
+      "title": "内閣感染症危機管理統括庁組織規則",
       "category": "ministerial_ordinances"
     },
     {

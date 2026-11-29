@@ -1,7 +1,7 @@
 {
   "category": "cabinet_orders",
   "category_name": "政令",
-  "count": 2325,
+  "count": 2326,
   "laws": [
     {
       "id": "322CO0000000052",
@@ -13951,6 +13951,12 @@
       "id": "508CO0000000342",
       "lawNum": "令和八年政令第三百四十二号",
       "title": "国家社会機能継続性確保施策及び副首都の整備に係る施策の推進に関する法律施行令",
+      "category": "cabinet_orders"
+    },
+    {
+      "id": "508CO0000000351",
+      "lawNum": "令和八年政令第三百五十一号",
+      "title": "地方公共団体の議会の議員及び長の選挙期日等の臨時特例に関する法律施行令",
       "category": "cabinet_orders"
     }
   ]
