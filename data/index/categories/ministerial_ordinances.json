@@ -1,7 +1,7 @@
 {
   "category": "ministerial_ordinances",
   "category_name": "省令",
-  "count": 98,
+  "count": 99,
   "laws": [
     {
       "id": "508M60001000001",
@@ -553,6 +553,12 @@
       "id": "508M60000400080",
       "lawNum": "令和八年経済産業省令第八十号",
       "title": "地域経済牽引事業の促進による地域の成長発展の基盤強化に関する法律第十二条の四に規定する承認地域経済牽引事業用地整備に関する省令",
+      "category": "ministerial_ordinances"
+    },
+    {
+      "id": "508M60002000027",
+      "lawNum": "令和八年防衛省令第二十七号",
+      "title": "防衛省の職員の俸給の切替えに関する省令",
       "category": "ministerial_ordinances"
     },
     {
