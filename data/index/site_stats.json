@@ -1,15 +1,15 @@
 {
-  "total_laws": 9012,
+  "total_laws": 9016,
   "by_category": {
     "constitution": 1,
-    "misc": 4434,
-    "acts": 2080,
+    "misc": 4433,
+    "acts": 2082,
     "imperial_orders": 69,
     "cabinet_orders": 2327,
-    "ministerial_ordinances": 99,
+    "ministerial_ordinances": 102,
     "rules": 2
   },
-  "updated_at": "2026-12-06T23:44:43.102Z",
+  "updated_at": "2026-12-14T07:17:53.623Z",
   "legislators_count": 693,
   "parties_count": 12,
   "bills_count": 16597

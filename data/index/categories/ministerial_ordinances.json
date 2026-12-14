@@ -1,7 +1,7 @@
 {
   "category": "ministerial_ordinances",
   "category_name": "省令",
-  "count": 99,
+  "count": 102,
   "laws": [
     {
       "id": "508M60001000001",
@@ -271,12 +271,6 @@
       "id": "508M60000020014",
       "lawNum": "令和八年外務省令第十四号",
       "title": "同行子女手当の支給に関する規則",
-      "category": "ministerial_ordinances"
-    },
-    {
-      "id": "508M60000008057",
-      "lawNum": "令和八年総務省令第五十七号",
-      "title": "令和八年度分の地方特例交付金の交付額の特例に関する省令",
       "category": "ministerial_ordinances"
     },
     {
@@ -556,21 +550,45 @@
       "category": "ministerial_ordinances"
     },
     {
+      "id": "508M60000500002",
+      "lawNum": "令和八年厚生労働省・経済産業省令第二号",
+      "title": "産業競争力強化法の規定による株式会社への組織変更に関する省令",
+      "category": "ministerial_ordinances"
+    },
+    {
+      "id": "508M60000E00003",
+      "lawNum": "令和八年農林水産省・経済産業省・国土交通省令第三号",
+      "title": "産業競争力強化法第百四十条の二第三項ただし書の経済産業省令・農林水産省令・国土交通省令で定める軽微な変更を定める省令",
+      "category": "ministerial_ordinances"
+    },
+    {
+      "id": "508M60000400085",
+      "lawNum": "令和八年経済産業省令第八十五号",
+      "title": "産業競争力強化法第百四十条の二十八第一項に規定する生活維持物品役務需要減等事業適応支援業務を行う者の認定等に関する省令",
+      "category": "ministerial_ordinances"
+    },
+    {
       "id": "508M60002000027",
       "lawNum": "令和八年防衛省令第二十七号",
       "title": "防衛省の職員の俸給の切替えに関する省令",
       "category": "ministerial_ordinances"
     },
     {
-      "id": "505RPMD08140003",
-      "lawNum": "令和五年八月十四日内閣総理大臣決定",
-      "title": "内閣感染症危機管理統括庁に感染症危機管理統括審議官を置く規則",
+      "id": "508M60000200076",
+      "lawNum": "令和八年農林水産省令第七十六号",
+      "title": "重要品種の育成及びその種苗の生産の振興に関する法律施行規則",
       "category": "ministerial_ordinances"
     },
     {
       "id": "505RPMD08140002",
       "lawNum": "令和五年八月十四日内閣総理大臣決定",
       "title": "内閣感染症危機管理統括庁組織規則",
+      "category": "ministerial_ordinances"
+    },
+    {
+      "id": "505RPMD08140003",
+      "lawNum": "令和五年八月十四日内閣総理大臣決定",
+      "title": "内閣感染症危機管理統括庁に感染症危機管理統括審議官を置く規則",
       "category": "ministerial_ordinances"
     },
     {
