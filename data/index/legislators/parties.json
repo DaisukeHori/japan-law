@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-20T20:53:39.234Z",
+  "updated_at": "2026-12-27T21:40:33.423Z",
   "parties": [
     {
       "id": "ldp",
       "name": "自由民主党",
       "short_name": "自民",
       "color": "#e74c3c",
-      "member_count": 347,
+      "member_count": 341,
       "official_url": "https://www.jimin.jp/"
     },
     {
@@ -14,7 +14,7 @@
       "name": "立憲民主党",
       "short_name": "立憲",
       "color": "#3498db",
-      "member_count": 137,
+      "member_count": 136,
       "official_url": "https://cdp-japan.jp/"
     },
     {

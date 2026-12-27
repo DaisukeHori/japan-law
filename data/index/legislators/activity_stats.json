@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-20T20:53:39.234Z",
+  "updated_at": "2026-12-27T21:40:33.423Z",
   "summary": {
-    "total_legislators": 693,
+    "total_legislators": 686,
     "councillors": 247,
-    "representatives": 446,
+    "representatives": 439,
     "total_bills": 16597,
     "passed_bills": 6267,
     "overall_success_rate": 0.3775983611496054
@@ -11,11 +11,11 @@
   "by_party": {
     "ldp": {
       "name": "自由民主党",
-      "member_count": 347
+      "member_count": 341
     },
     "cdp": {
       "name": "立憲民主党",
-      "member_count": 137
+      "member_count": 136
     },
     "ishin": {
       "name": "日本維新の会",
